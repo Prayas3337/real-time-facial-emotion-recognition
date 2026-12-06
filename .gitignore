@@ -1,0 +1,18 @@
+# Local environments and Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# FER-2013 is downloaded separately; do not commit the large source CSVs.
+data/*
+!data/.gitkeep
+
+# Generated model exports and transient training checkpoints
+artifacts/checkpoints/*.onnx
+artifacts/checkpoints/*_epoch*.pt
+artifacts/checkpoints/mobilenet.pt
+artifacts/checkpoints/best_*.pt
+*.tmp
+*.log

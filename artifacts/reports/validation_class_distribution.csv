@@ -1,0 +1,8 @@
+class_id,class_name,count
+0,Angry,599
+1,Disgust,65
+2,Fear,615
+3,Happy,1082
+4,Sad,725
+5,Surprise,476
+6,Neutral,745
